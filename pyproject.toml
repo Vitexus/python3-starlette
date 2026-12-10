@@ -8,7 +8,7 @@ version = "1.10.0"
 description = "The little ASGI library that shines."
 readme = "README.md"
 license = "BSD-3-Clause"
-license-files = ["LICENSE.md"]
+license-files = { value = ["LICENSE.md"] }
 requires-python = ">=3.11"
 authors = [
     { name = "Tom Christie", email = "tom@tomchristie.com" }
