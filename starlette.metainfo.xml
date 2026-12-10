@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="console-application">
+  <id>org.starlette.Starlette</id>
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>BSD-3-Clause</project_license>
+  <name>Starlette</name>
+  <summary>The little ASGI library that shines</summary>
+  <description>
+    <p>Starlette is the little ASGI (Asynchronous Server Gateway Interface) library that shines. It's designed to be fast, simple, and modular, making it perfect for building modern async web applications and APIs in Python.</p>
+    <p>Starlette provides a lightweight foundation for building web applications with support for routing, websockets, static file serving, and more. It's the foundation for many popular frameworks including FastAPI.</p>
+  </description>
+  <launchable type="url">https://github.com/Kludex/starlette</launchable>
+  <url type="homepage">https://github.com/Kludex/starlette</url>
+  <url type="documentation">https://starlette.dev/</url>
+  <url type="bugtracker">https://github.com/Kludex/starlette/issues</url>
+  <url type="donation">https://github.com/sponsors/Kludex</url>
+  <provides>
+    <binary>starlette</binary>
+  </provides>
+  <categories>
+    <category>Development</category>
+    <category>Utility</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.10.0" date="2024-01-01"/>
+  </releases>
+</component>
