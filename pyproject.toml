@@ -1,10 +1,10 @@
 [build-system]
-requires = ["hatchling", "uv-dynamic-versioning"]
+requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
 name = "starlette"
-dynamic = ["version"]
+version = "1.10.0"
 description = "The little ASGI library that shines."
 readme = "README.md"
 license = "BSD-3-Clause"
@@ -27,7 +27,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
-    "Programming Language :: Python :: 3.15",
+    # "Programming Language :: Python :: 3.15",
     "Topic :: Internet :: WWW/HTTP",
 ]
 dependencies = [
@@ -98,19 +98,6 @@ Documentation = "https://starlette.dev/"
 Changelog = "https://github.com/Kludex/starlette/releases"
 Funding = "https://github.com/sponsors/Kludex"
 Source = "https://github.com/Kludex/starlette"
-
-[tool.hatch.version]
-source = "uv-dynamic-versioning"
-
-[tool.hatch.build.hooks.version]
-path = "starlette/_version.py"
-
-[tool.uv-dynamic-versioning]
-vcs = "git"
-style = "pep440"
-pattern = "default-unprefixed"
-bump = true
-fallback-version = "0.0.0"
 
 [tool.ruff]
 line-length = 120

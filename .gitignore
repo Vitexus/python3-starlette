@@ -12,4 +12,13 @@ venv*/
 .python-version
 build/
 dist/
+.pybuild/
 starlette/_version.py
+debian/python3-starlette.debhelper.log
+debian/python3-starlette.substvars
+debian/python3-starlette.prerm.debhelper
+debian/python3-starlette.postinst.debhelper
+debian/debhelper-build-stamp
+debian/python3-starlette/
+debian/.debhelper/
+debian/files

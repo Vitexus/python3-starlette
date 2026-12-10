@@ -1,1 +1,3 @@
-from starlette._version import __version__ as __version__
+"""Starlette is a lightweight ASGI framework/toolkit."""
+
+__version__ = "1.10.0"

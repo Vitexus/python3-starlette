@@ -1,0 +1,9 @@
+Version: 5
+
+Source: https://github.com/encode/starlette
+Matching-Pattern: refs/tags/@ANY_VERSION@
+Compression: gz
+Mode: git
+Pgpmode: none
+Dversion-Mangle: s/\+ds(\.?\d+)?$//
+Uversion-Mangle: s/(\d)[_\.\-\+]?((alpha|beta|post|pre|dev|RC|rc)\.?\d*)$/$1~$2/
